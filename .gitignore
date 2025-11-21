@@ -1,0 +1,30 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Jupyter & IPython
+.ipynb_checkpoints/
+
+# Streamlit cache
+.streamlit/
+
+# VS Code & IDE settings
+.vscode/
+.idea/
+
+# Environment / secrets
+.env
+.env.*
+
+# OS / misc
+.DS_Store
+Thumbs.db
+
+# Model & artifacts (keep if needed; comment out to include)
+# *.joblib
